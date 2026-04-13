@@ -1,0 +1,2211 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>고1 영어 지문 분석 | 20~41번</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Serif+KR:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0d0f14;
+    --bg2: #13161e;
+    --bg3: #1a1e28;
+    --card: #1e2330;
+    --card2: #252b3a;
+    --border: #2e3448;
+    --accent: #4f8ef7;
+    --accent2: #7c5af7;
+    --accent3: #f7584f;
+    --accent4: #4fd9a0;
+    --accent5: #f7c34f;
+    --text: #e8eaf0;
+    --text2: #9ba3bc;
+    --text3: #6b7490;
+    --highlight: #ffe066;
+    --red: #ff6b6b;
+    --green: #4fd9a0;
+    --blue: #4f8ef7;
+    --purple: #a78bfa;
+    --orange: #fb923c;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  /* Header */
+  .header {
+    background: linear-gradient(135deg, #0d0f14 0%, #1a1040 50%, #0d1a2a 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 40px 24px 32px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    top: -80px; left: 50%;
+    transform: translateX(-50%);
+    width: 600px; height: 300px;
+    background: radial-gradient(ellipse, rgba(79,142,247,0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .header-badge {
+    display: inline-block;
+    background: rgba(79,142,247,0.15);
+    border: 1px solid rgba(79,142,247,0.4);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+  }
+  .header h1 {
+    font-family: 'Noto Serif KR', serif;
+    font-size: clamp(24px, 4vw, 40px);
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+  }
+  .header h1 span { color: var(--accent); }
+  .header p {
+    color: var(--text2);
+    font-size: 14px;
+    font-weight: 400;
+  }
+  .header-meta {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .meta-chip {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 12px;
+    color: var(--text2);
+  }
+  .meta-chip b { color: var(--text); }
+
+  /* Nav Tabs */
+  .nav-wrapper {
+    background: var(--bg2);
+    border-bottom: 1px solid var(--border);
+    padding: 0 24px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    overflow-x: auto;
+  }
+  .nav-tabs {
+    display: flex;
+    gap: 0;
+    min-width: max-content;
+  }
+  .nav-tab {
+    padding: 14px 18px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text3);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+    white-space: nowrap;
+    background: none;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    font-family: 'Noto Sans KR', sans-serif;
+  }
+  .nav-tab:hover { color: var(--text2); }
+  .nav-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+  /* Main Layout */
+  .main { max-width: 960px; margin: 0 auto; padding: 32px 20px 80px; }
+
+  /* Section */
+  .section { display: none; }
+  .section.active { display: block; }
+
+  /* Passage Card */
+  .passage-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+  }
+  .passage-card:hover { box-shadow: 0 4px 32px rgba(0,0,0,0.3); }
+
+  .passage-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 22px;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    user-select: none;
+  }
+  .passage-num {
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Space Mono', monospace;
+    font-size: 15px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .num-blue { background: rgba(79,142,247,0.2); color: var(--accent); border: 1px solid rgba(79,142,247,0.3); }
+  .num-purple { background: rgba(167,139,250,0.2); color: var(--purple); border: 1px solid rgba(167,139,250,0.3); }
+  .num-green { background: rgba(79,217,160,0.2); color: var(--green); border: 1px solid rgba(79,217,160,0.3); }
+  .num-orange { background: rgba(251,146,60,0.2); color: var(--orange); border: 1px solid rgba(251,146,60,0.3); }
+  .num-red { background: rgba(255,107,107,0.2); color: var(--red); border: 1px solid rgba(255,107,107,0.3); }
+
+  .passage-header-info { flex: 1; }
+  .passage-type-badge {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 10px;
+    margin-bottom: 4px;
+  }
+  .badge-blue { background: rgba(79,142,247,0.15); color: var(--accent); }
+  .badge-purple { background: rgba(167,139,250,0.15); color: var(--purple); }
+  .badge-green { background: rgba(79,217,160,0.15); color: var(--green); }
+  .badge-orange { background: rgba(251,146,60,0.15); color: var(--orange); }
+  .badge-red { background: rgba(255,107,107,0.15); color: var(--red); }
+
+  .passage-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0;
+  }
+  .passage-subtitle {
+    font-size: 12px;
+    color: var(--text3);
+    margin-top: 2px;
+  }
+  .toggle-icon {
+    color: var(--text3);
+    font-size: 18px;
+    transition: transform 0.3s;
+  }
+  .passage-card.open .toggle-icon { transform: rotate(180deg); }
+
+  .passage-body { display: none; padding: 22px; }
+  .passage-card.open .passage-body { display: block; }
+
+  /* Core Summary */
+  .core-box {
+    background: linear-gradient(135deg, rgba(79,142,247,0.08), rgba(124,90,247,0.08));
+    border: 1px solid rgba(79,142,247,0.25);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+  }
+  .core-box-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .core-box p {
+    font-size: 14px;
+    color: var(--text);
+    font-weight: 500;
+  }
+
+  /* Info Grid */
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .info-item {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .info-item-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--text3);
+    margin-bottom: 5px;
+  }
+  .info-item p {
+    font-size: 13px;
+    color: var(--text2);
+    font-weight: 400;
+  }
+  .info-item p b { color: var(--text); font-weight: 600; }
+
+  /* Flow Diagram */
+  .flow-section { margin-bottom: 20px; }
+  .flow-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text3);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .flow-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+  .flow-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .flow-step {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .flow-connector {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    flex-shrink: 0;
+    width: 20px;
+    padding-top: 3px;
+  }
+  .flow-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+  .flow-dot.green { background: var(--green); }
+  .flow-dot.orange { background: var(--orange); }
+  .flow-dot.red { background: var(--red); }
+  .flow-dot.purple { background: var(--purple); }
+  .flow-line {
+    width: 2px;
+    flex: 1;
+    min-height: 20px;
+    background: var(--border);
+  }
+  .flow-text {
+    font-size: 13px;
+    color: var(--text2);
+    padding-bottom: 16px;
+    padding-top: 1px;
+  }
+  .flow-text b { color: var(--highlight); font-weight: 600; }
+  .flow-text em { color: var(--accent); font-style: normal; }
+
+  /* Sentence Analysis */
+  .sentence-section { margin-bottom: 20px; }
+  .sentence-item {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 8px;
+  }
+  .sentence-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text3);
+    margin-bottom: 6px;
+  }
+  .sentence-orig {
+    font-size: 13.5px;
+    color: var(--text);
+    margin-bottom: 8px;
+    line-height: 1.7;
+  }
+  .sentence-orig .fill-blank {
+    background: rgba(79,142,247,0.2);
+    border-bottom: 2px solid var(--accent);
+    padding: 1px 6px;
+    border-radius: 4px 4px 0 0;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .sentence-orig .keyword {
+    background: rgba(255,224,102,0.15);
+    color: var(--highlight);
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+  .sentence-ko {
+    font-size: 12.5px;
+    color: var(--text3);
+    border-left: 3px solid var(--border);
+    padding-left: 10px;
+    margin-top: 6px;
+  }
+  .sentence-note {
+    font-size: 12px;
+    color: var(--accent4);
+    margin-top: 6px;
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .sentence-note::before { content: '💡'; flex-shrink: 0; }
+
+  /* Vocab Grid */
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  .vocab-item {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .vocab-en {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .vocab-eq {
+    font-size: 11px;
+    color: var(--accent);
+    font-family: 'Space Mono', monospace;
+  }
+  .vocab-ko {
+    font-size: 12px;
+    color: var(--text3);
+  }
+
+  /* Exam Points */
+  .exam-points {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-bottom: 20px;
+  }
+  .exam-points-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent5);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .exam-point-item {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .exam-point-item:last-child { border-bottom: none; }
+  .exam-point-tag {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    margin-top: 1px;
+  }
+  .tag-yellow { background: rgba(247,195,79,0.2); color: var(--accent5); }
+  .tag-blue { background: rgba(79,142,247,0.2); color: var(--accent); }
+  .tag-green { background: rgba(79,217,160,0.2); color: var(--green); }
+  .tag-red { background: rgba(255,107,107,0.2); color: var(--red); }
+  .tag-purple { background: rgba(167,139,250,0.2); color: var(--purple); }
+  .exam-point-text { font-size: 13px; color: var(--text2); }
+  .exam-point-text b { color: var(--text); }
+
+  /* Q&A */
+  .qa-section { margin-top: 20px; }
+  .qa-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text3);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .qa-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+  .qa-item {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+  .qa-question {
+    padding: 14px 16px;
+    cursor: pointer;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    user-select: none;
+  }
+  .qa-q-num {
+    background: rgba(79,142,247,0.15);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 700;
+    font-family: 'Space Mono', monospace;
+    padding: 4px 8px;
+    border-radius: 6px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .qa-q-text { font-size: 13.5px; color: var(--text); flex: 1; line-height: 1.6; }
+  .qa-arrow { color: var(--text3); font-size: 14px; transition: transform 0.2s; flex-shrink: 0; margin-top: 3px; }
+  .qa-item.open .qa-arrow { transform: rotate(180deg); }
+  .qa-answer {
+    display: none;
+    padding: 14px 16px;
+    border-top: 1px solid var(--border);
+    background: rgba(79,142,247,0.04);
+  }
+  .qa-item.open .qa-answer { display: block; }
+  .answer-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--green);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .answer-choice {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+  }
+  .answer-choice.correct { background: rgba(79,217,160,0.1); border: 1px solid rgba(79,217,160,0.3); }
+  .answer-choice.wrong { background: rgba(255,107,107,0.06); border: 1px solid rgba(255,107,107,0.15); opacity: 0.65; }
+  .choice-mark { font-size: 12px; font-weight: 700; width: 22px; flex-shrink: 0; margin-top: 1px; }
+  .correct .choice-mark { color: var(--green); }
+  .wrong .choice-mark { color: var(--red); }
+  .choice-text { font-size: 13px; color: var(--text2); }
+  .correct .choice-text { color: var(--text); }
+  .answer-explanation {
+    margin-top: 12px;
+    padding: 12px 14px;
+    background: rgba(79,142,247,0.07);
+    border: 1px solid rgba(79,142,247,0.2);
+    border-radius: 8px;
+    font-size: 13px;
+    color: var(--text2);
+    line-height: 1.7;
+  }
+  .answer-explanation b { color: var(--accent); }
+
+  /* TF Section */
+  .tf-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .tf-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: var(--bg3);
+    border: 1px solid var(--border);
+  }
+  .tf-badge {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 6px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .tf-t { background: rgba(79,217,160,0.15); color: var(--green); }
+  .tf-f { background: rgba(255,107,107,0.15); color: var(--red); }
+  .tf-text { font-size: 13px; color: var(--text2); line-height: 1.6; }
+
+  /* Overview Page */
+  .overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  .overview-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .overview-card:hover {
+    border-color: rgba(79,142,247,0.4);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  }
+  .ov-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .ov-num {
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Space Mono', monospace;
+    font-size: 14px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .ov-info { flex: 1; }
+  .ov-type { font-size: 10px; color: var(--text3); font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+  .ov-title { font-size: 13px; color: var(--text); font-weight: 600; margin-top: 2px; }
+  .ov-core { font-size: 12px; color: var(--text3); line-height: 1.5; }
+  .ov-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+  }
+  .ov-footer-text { font-size: 11px; color: var(--text3); }
+  .ov-arrow { font-size: 14px; color: var(--accent); }
+
+  /* Stats Bar */
+  .stats-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+  }
+  .stat-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .stat-label { font-size: 12px; color: var(--text3); margin-top: 4px; }
+
+  /* Divider */
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 20px 0;
+  }
+
+  /* Scroll top button */
+  .scroll-top {
+    position: fixed;
+    bottom: 32px;
+    right: 24px;
+    width: 44px; height: 44px;
+    background: var(--accent);
+    border: none;
+    border-radius: 50%;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(79,142,247,0.4);
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 200;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .scroll-top.visible { opacity: 1; pointer-events: all; }
+  .scroll-top:hover { transform: scale(1.1); }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    .main { padding: 20px 12px 60px; }
+    .info-grid { grid-template-columns: 1fr; }
+    .stats-bar { gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-badge">2026 · 고1 · 1학기</div>
+  <h1>영어 지문 분석 <span>20–41번</span></h1>
+  <p>by JSM · 시험 완전 정복 자료집</p>
+  <div class="header-meta">
+    <div class="meta-chip">총 <b>12</b>개 지문</div>
+    <div class="meta-chip">문항 <b>20~41번</b></div>
+    <div class="meta-chip">고등학교 <b>1학년</b></div>
+    <div class="meta-chip">핵심 어휘 + 문장분석 + 문제 수록</div>
+  </div>
+</div>
+
+<!-- Nav -->
+<div class="nav-wrapper">
+  <div class="nav-tabs">
+    <button class="nav-tab active" onclick="showSection('overview')">📋 전체 개요</button>
+    <button class="nav-tab" onclick="showSection('p20')">20번</button>
+    <button class="nav-tab" onclick="showSection('p21')">21번</button>
+    <button class="nav-tab" onclick="showSection('p22')">22번</button>
+    <button class="nav-tab" onclick="showSection('p23')">23번</button>
+    <button class="nav-tab" onclick="showSection('p24')">24번</button>
+    <button class="nav-tab" onclick="showSection('p29')">29번</button>
+    <button class="nav-tab" onclick="showSection('p30')">30번</button>
+    <button class="nav-tab" onclick="showSection('p31')">31번</button>
+    <button class="nav-tab" onclick="showSection('p32')">32번</button>
+    <button class="nav-tab" onclick="showSection('p33')">33번</button>
+    <button class="nav-tab" onclick="showSection('p34')">34번</button>
+    <button class="nav-tab" onclick="showSection('p35')">35번</button>
+    <button class="nav-tab" onclick="showSection('p36')">36번</button>
+    <button class="nav-tab" onclick="showSection('p37')">37번</button>
+    <button class="nav-tab" onclick="showSection('p38')">38번</button>
+    <button class="nav-tab" onclick="showSection('p39')">39번</button>
+    <button class="nav-tab" onclick="showSection('p40')">40번</button>
+    <button class="nav-tab" onclick="showSection('p4142')">41-42번</button>
+  </div>
+</div>
+
+<div class="main">
+
+<!-- ==================== OVERVIEW ==================== -->
+<div id="section-overview" class="section active">
+  <div class="stats-bar">
+    <div class="stat-card"><div class="stat-num">12</div><div class="stat-label">총 지문 수</div></div>
+    <div class="stat-card"><div class="stat-num">22</div><div class="stat-label">총 문항 수</div></div>
+    <div class="stat-card"><div class="stat-num">120+</div><div class="stat-label">핵심 어휘</div></div>
+    <div class="stat-card"><div class="stat-num">100%</div><div class="stat-label">시험 대비</div></div>
+  </div>
+
+  <div class="overview-grid">
+    <div class="overview-card" onclick="showSection('p20')">
+      <div class="ov-top">
+        <div class="ov-num num-blue">20</div>
+        <div class="ov-info">
+          <div class="ov-type">주장 추론</div>
+          <div class="ov-title">개인 이야기로 설득력 높이기</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 말보다 말하는 사람에게 먼저 마음을 연다</div>
+      <div class="ov-footer"><span class="ov-footer-text">personal openness → persuasion</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p21')">
+      <div class="ov-top">
+        <div class="ov-num num-purple">21</div>
+        <div class="ov-info">
+          <div class="ov-type">함의 추론</div>
+          <div class="ov-title">미래 세대를 위한 책임</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 오늘의 결정이 수십억 미래 세대의 삶을 만든다</div>
+      <div class="ov-footer"><span class="ov-footer-text">seven generation stewardship</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p22')">
+      <div class="ov-top">
+        <div class="ov-num num-green">22</div>
+        <div class="ov-info">
+          <div class="ov-type">요지 추론</div>
+          <div class="ov-title">미각은 평생 바꿀 수 있다</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 neuroplasticity → taste is trainable</div>
+      <div class="ov-footer"><span class="ov-footer-text">반복 경험 + 변화 의지 = 핵심</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p23')">
+      <div class="ov-top">
+        <div class="ov-num num-orange">23</div>
+        <div class="ov-info">
+          <div class="ov-type">주제 추론</div>
+          <div class="ov-title">청소년 동조성의 변화</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 14세 최고 → 이후 감소 → 독립적 사고</div>
+      <div class="ov-footer"><span class="ov-footer-text">conformity peaks at age 14</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p24')">
+      <div class="ov-top">
+        <div class="ov-num num-red">24</div>
+        <div class="ov-info">
+          <div class="ov-type">제목 추론</div>
+          <div class="ov-title">습관 결합으로 행동 바꾸기</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 temptation bundling → 운동빈도 51% 증가</div>
+      <div class="ov-footer"><span class="ov-footer-text">즐거운 행동 + 필요한 행동</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p29')">
+      <div class="ov-top">
+        <div class="ov-num num-blue">29</div>
+        <div class="ov-info">
+          <div class="ov-type">어법</div>
+          <div class="ov-title">개념적 모델과 디지털 시스템</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 폴더 아이콘은 실재가 아닌 효과적인 개념화</div>
+      <div class="ov-footer"><span class="ov-footer-text">conceptual model ≠ literal reality</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p30')">
+      <div class="ov-top">
+        <div class="ov-num num-purple">30</div>
+        <div class="ov-info">
+          <div class="ov-type">어휘</div>
+          <div class="ov-title">걷기의 역설 (개도국 vs 선진국)</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 같은 걷기 = 부담 (개도국) / 선택 (선진국)</div>
+      <div class="ov-footer"><span class="ov-footer-text">paradox of walking</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p31')">
+      <div class="ov-top">
+        <div class="ov-num num-green">31</div>
+        <div class="ov-info">
+          <div class="ov-type">빈칸 추론</div>
+          <div class="ov-title">장난감 과잉과 아이의 창의성</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 많은 장난감 → 선택 마비 → 창의성 저하</div>
+      <div class="ov-footer"><span class="ov-footer-text">streamline → imagination</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p32')">
+      <div class="ov-top">
+        <div class="ov-num num-orange">32</div>
+        <div class="ov-info">
+          <div class="ov-type">빈칸 추론</div>
+          <div class="ov-title">능력의 착각과 능동적 학습</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 익숙함 ≠ 이해 → 가르치기로 진짜 실력</div>
+      <div class="ov-footer"><span class="ov-footer-text">illusion of competence</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p33')">
+      <div class="ov-top">
+        <div class="ov-num num-red">33</div>
+        <div class="ov-info">
+          <div class="ov-type">빈칸 추론</div>
+          <div class="ov-title">수메르인의 추상적 숫자 발명</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 수를 사물에서 분리 → 지적 도약</div>
+      <div class="ov-footer"><span class="ov-footer-text">emancipated number</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p34')">
+      <div class="ov-top">
+        <div class="ov-num num-blue">34</div>
+        <div class="ov-info">
+          <div class="ov-type">빈칸 추론</div>
+          <div class="ov-title">내집단 모방과 집단 규범</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 싫어도 내집단 모방 → 효율보다 규범</div>
+      <div class="ov-footer"><span class="ov-footer-text">overimitation → ingroup norms</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p35')">
+      <div class="ov-top">
+        <div class="ov-num num-purple">35</div>
+        <div class="ov-info">
+          <div class="ov-type">무관한 문장</div>
+          <div class="ov-title">지방세포와 Set Point 이론</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 어릴 때 지방세포 수 → 성인 식욕 결정</div>
+      <div class="ov-footer"><span class="ov-footer-text">set point theory</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p36')">
+      <div class="ov-top">
+        <div class="ov-num num-green">36</div>
+        <div class="ov-info">
+          <div class="ov-type">순서 배열</div>
+          <div class="ov-title">"Less is More"의 역설</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 단순화 추구 → 기능 숨겨짐 → 불편해짐</div>
+      <div class="ov-footer"><span class="ov-footer-text">simplification → hidden functions</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p37')">
+      <div class="ov-top">
+        <div class="ov-num num-orange">37</div>
+        <div class="ov-info">
+          <div class="ov-type">순서 배열</div>
+          <div class="ov-title">플라스틱 산업과 책임 전가</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 재활용 홍보 = 오염 책임을 소비자에게</div>
+      <div class="ov-footer"><span class="ov-footer-text">plastics industry → consumer blame</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p38')">
+      <div class="ov-top">
+        <div class="ov-num num-red">38</div>
+        <div class="ov-info">
+          <div class="ov-type">문장 삽입</div>
+          <div class="ov-title">쿤의 패러다임과 과학적 진보</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 진보 = 더 정확해짐(X) → 관점의 전환(O)</div>
+      <div class="ov-footer"><span class="ov-footer-text">paradigm shift = horizontal shift</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p39')">
+      <div class="ov-top">
+        <div class="ov-num num-blue">39</div>
+        <div class="ov-info">
+          <div class="ov-type">문장 삽입</div>
+          <div class="ov-title">겨울 온실의 극적 변화</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 새벽엔 죽은 듯 → 몇 시간 후 생명력</div>
+      <div class="ov-footer"><span class="ov-footer-text">deceptive appearance → hidden vitality</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p40')">
+      <div class="ov-top">
+        <div class="ov-num num-purple">40</div>
+        <div class="ov-info">
+          <div class="ov-type">요약</div>
+          <div class="ov-title">어린이 독립성과 도시 구조</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 독립성 = 부모 노력이 아닌 사회 구조 변화 필요</div>
+      <div class="ov-footer"><span class="ov-footer-text">structural + cultural change needed</span><span class="ov-arrow">→</span></div>
+    </div>
+    <div class="overview-card" onclick="showSection('p4142')">
+      <div class="ov-top">
+        <div class="ov-num num-green">41-42</div>
+        <div class="ov-info">
+          <div class="ov-type">대의 파악</div>
+          <div class="ov-title">인내심의 변화: 수동 → 능동적 힘</div>
+        </div>
+      </div>
+      <div class="ov-core">💡 속도 사회에서 서두르지 않는 것 = 강함</div>
+      <div class="ov-footer"><span class="ov-footer-text">patience = form of power</span><span class="ov-arrow">→</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 20번 ==================== -->
+<div id="section-p20" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-blue">20</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-blue">주장 추론</div>
+        <div class="passage-title">개인 이야기 공유 → 청중 유대감 → 설득력 향상</div>
+        <div class="passage-subtitle">Personal Openness Builds Audience Connection</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>사람은 <b>'말'</b>보다 <b>'말하는 사람'</b>과 먼저 연결될 때 더 잘 설득된다.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item">
+          <div class="info-item-label">주제 (Topic)</div>
+          <p>Personal openness builds audience connection</p>
+        </div>
+        <div class="info-item">
+          <div class="info-item-label">요지 (Main Idea)</div>
+          <p>arguments alone are weak; personal revelation <b>strengthens persuasion</b></p>
+        </div>
+        <div class="info-item">
+          <div class="info-item-label">함의 (Implication)</div>
+          <p>Effective persuasion depends on <b>human connection</b>, not logic alone</p>
+        </div>
+      </div>
+
+      <div class="flow-section">
+        <div class="flow-title">🔄 흐름 도식화</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot"></div><div class="flow-line"></div></div>
+            <div class="flow-text"><b>개인 이야기 / 감정 / 결점 공개</b></div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot green"></div><div class="flow-line"></div></div>
+            <div class="flow-text">청중이 <em>"이 사람도 나랑 비슷하네"</em>라고 느낌</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot orange"></div><div class="flow-line"></div></div>
+            <div class="flow-text">심리적 거리 감소 → 신뢰 형성</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot red"></div></div>
+            <div class="flow-text">그다음 <b>주장(arguments)이 더 잘 먹힘</b></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sentence-section">
+        <div class="flow-title">📝 핵심 문장 분석</div>
+        <div class="sentence-item">
+          <div class="sentence-num">S1 · 핵심문장</div>
+          <div class="sentence-orig">There is simply no better way to influence or stir an audience instantly, powerfully, authentically — than by <span class="fill-blank">opening up to them with a personal story or anecdote</span>.</div>
+          <div class="sentence-ko">개인적인 이야기나 일화로 청중에게 마음을 터놓는 것보다 즉각적으로, 강력하게, 그리고 진정성 있게 그들에게 영향을 주거나 동요시키는 더 나은 방법은 결코 없다.</div>
+          <div class="sentence-note">빈칸 포인트! "opening up to them with a personal story" → 글 전체 주제</div>
+        </div>
+        <div class="sentence-item">
+          <div class="sentence-num">S5 · 핵심문장</div>
+          <div class="sentence-orig">The harsh reality is that people won't bond with <span class="keyword">your arguments in a vacuum</span>, but they will bond with <span class="keyword">"you" — the person making those arguments</span>.</div>
+          <div class="sentence-ko">냉혹한 현실은 사람들이 진공 상태에서는 여러분의 주장과 유대감을 형성하지 않을 것이나, 그 주장을 하는 사람인 '여러분'과는 유대감을 형성할 것이라는 점이다.</div>
+          <div class="sentence-note">in a vacuum = without context, independently. 주장 자체보다 사람이 먼저!</div>
+        </div>
+        <div class="sentence-item">
+          <div class="sentence-num">S6 · 함의</div>
+          <div class="sentence-orig">By sharing a revealing story or a personal flaw, you allow audience members a way to <span class="keyword">identify with you</span>.</div>
+          <div class="sentence-ko">의미심장한 이야기나 개인적인 결점을 공유함으로써, 여러분은 청중 구성원들이 여러분과 동일시할 방식을 허용한다.</div>
+          <div class="sentence-note">identify with = relate to, sympathize with 공감하다/동일시하다</div>
+        </div>
+      </div>
+
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-yellow">주장</div>
+          <div class="exam-point-text">개인적인 이야기 공유는 청중과의 유대감을 형성하여 설득력을 높인다.</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-blue">빈칸</div>
+          <div class="exam-point-text"><b>opening up to them with a personal story</b> — 즉각적이고 진정성 있는 영향력의 핵심 방법</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-green">어휘</div>
+          <div class="exam-point-text">tried-and-tested = proven / lay the groundwork = pave the way / identify with = relate to</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-red">함의</div>
+          <div class="exam-point-text">말(arguments)보다 말하는 사람(person)에게 먼저 마음을 연다 → 효과적인 설득은 논리가 아닌 인간적 연결에서 시작</div>
+        </div>
+      </div>
+
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">influence</div><div class="vocab-eq">= affect, sway</div><div class="vocab-ko">영향을 미치다</div></div>
+        <div class="vocab-item"><div class="vocab-en">authentically</div><div class="vocab-eq">= genuinely, sincerely</div><div class="vocab-ko">진정성 있게</div></div>
+        <div class="vocab-item"><div class="vocab-en">self-deprecating</div><div class="vocab-eq">= humble, modest</div><div class="vocab-ko">자기비하적인</div></div>
+        <div class="vocab-item"><div class="vocab-en">tried-and-tested</div><div class="vocab-eq">= proven, reliable</div><div class="vocab-ko">검증된</div></div>
+        <div class="vocab-item"><div class="vocab-en">lay the groundwork</div><div class="vocab-eq">= pave the way</div><div class="vocab-ko">기반을 마련하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">in a vacuum</div><div class="vocab-eq">= without context</div><div class="vocab-ko">맥락 없이</div></div>
+        <div class="vocab-item"><div class="vocab-en">identify with</div><div class="vocab-eq">= relate to, empathize</div><div class="vocab-ko">공감하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">harsh</div><div class="vocab-eq">= severe, brutal</div><div class="vocab-ko">냉혹한</div></div>
+      </div>
+
+      <div class="qa-section">
+        <div class="qa-title">❓ 핵심 문제</div>
+        <div class="qa-item">
+          <div class="qa-question" onclick="toggleQA(this)">
+            <div class="qa-q-num">Q1</div>
+            <div class="qa-q-text">The author suggests that effective persuasion begins with building ______ rather than presenting arguments alone.</div>
+            <div class="qa-arrow">▾</div>
+          </div>
+          <div class="qa-answer">
+            <div class="answer-label">✓ 정답: C</div>
+            <div class="answer-choice wrong"><div class="choice-mark">A</div><div class="choice-text">statistical credibility</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">B</div><div class="choice-text">emotional detachment</div></div>
+            <div class="answer-choice correct"><div class="choice-mark">C ✓</div><div class="choice-text">personal connection</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">D</div><div class="choice-text">intellectual superiority</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">E</div><div class="choice-text">structured reasoning</div></div>
+            <div class="answer-explanation"><b>해설:</b> 글의 핵심은 논리(arguments)보다 개인적 연결(personal connection)이 먼저라는 것. S5: "people won't bond with your arguments... but they will bond with you"</div>
+          </div>
+        </div>
+        <div class="qa-item">
+          <div class="qa-question" onclick="toggleQA(this)">
+            <div class="qa-q-num">Q2</div>
+            <div class="qa-q-text">Which of the following is TRUE according to the passage?</div>
+            <div class="qa-arrow">▾</div>
+          </div>
+          <div class="qa-answer">
+            <div class="answer-label">✓ 정답: C</div>
+            <div class="answer-choice wrong"><div class="choice-mark">A</div><div class="choice-text">Audiences prefer detailed autobiographical narratives.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">B</div><div class="choice-text">Logical reasoning alone is sufficient for persuasion.</div></div>
+            <div class="answer-choice correct"><div class="choice-mark">C ✓</div><div class="choice-text">Personal disclosure helps listeners relate to the speaker.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">D</div><div class="choice-text">Emotional expression weakens credibility.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">E</div><div class="choice-text">Humor should be avoided in formal speeches.</div></div>
+            <div class="answer-explanation"><b>해설:</b> A 오류 - 긴 이야기 불필요(S2). B 오류 - 논리만으로는 부족. C 정답 - S6 "identify with you". D,E는 언급 없음</div>
+          </div>
+        </div>
+        <div class="qa-item">
+          <div class="qa-question" onclick="toggleQA(this)">
+            <div class="qa-q-num">Q3</div>
+            <div class="qa-q-text">What can be inferred about audience behavior?</div>
+            <div class="qa-arrow">▾</div>
+          </div>
+          <div class="qa-answer">
+            <div class="answer-label">✓ 정답: D</div>
+            <div class="answer-choice wrong"><div class="choice-mark">A</div><div class="choice-text">They evaluate arguments independently of the speaker.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">B</div><div class="choice-text">They are more persuaded by impersonal data.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">C</div><div class="choice-text">They require complete objectivity from speakers.</div></div>
+            <div class="answer-choice correct"><div class="choice-mark">D ✓</div><div class="choice-text">They tend to respond to relatable human qualities.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">E</div><div class="choice-text">They distrust emotional storytelling.</div></div>
+            <div class="answer-explanation"><b>해설:</b> S5에서 청중은 주장보다 사람(person making those arguments)에게 유대감을 형성한다고 했으므로, 공감 가능한 인간적 특성에 반응한다는 D가 정답.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="qa-section">
+        <div class="qa-title">✅ T/F 문제</div>
+        <div class="tf-grid">
+          <div class="tf-item"><div class="tf-badge tf-f">F</div><div class="tf-text">Speakers should rely solely on logical arguments rather than personal experiences to persuade an audience. → 본문과 정반대</div></div>
+          <div class="tf-item"><div class="tf-badge tf-t">T</div><div class="tf-text">Sharing minor personal details or emotions can effectively create a connection with listeners. → S3 지지</div></div>
+          <div class="tf-item"><div class="tf-badge tf-f">F</div><div class="tf-text">Long and detailed stories about personal life are essential for engagement. → S2에서 부정됨</div></div>
+          <div class="tf-item"><div class="tf-badge tf-t">T</div><div class="tf-text">Audiences are more likely to be persuaded when they feel emotionally connected to the speaker. → 핵심 주장</div></div>
+          <div class="tf-item"><div class="tf-badge tf-f">F</div><div class="tf-text">Establishing rapport is a negligible factor in persuasive communication. → rapport가 핵심임</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 21번 ==================== -->
+<div id="section-p21" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-purple">21</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-purple">함의 추론</div>
+        <div class="passage-title">인류의 책임: 미래 세대를 위한 좋은 조상 되기</div>
+        <div class="passage-subtitle">Ethical Foresight for Future Generations</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>"지금의 내 선택이 미래 사람들의 삶을 만든다." → 책임감 있는 장기적 사고 필요</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item">
+          <div class="info-item-label">주제</div>
+          <p>The moral obligation to consider long-term consequences on <b>future generations</b></p>
+        </div>
+        <div class="info-item">
+          <div class="info-item-label">핵심 개념</div>
+          <p><b>Seven Generation Stewardship</b> — 7대 후손에 미칠 영향 고려</p>
+        </div>
+      </div>
+
+      <div class="flow-section">
+        <div class="flow-title">🔄 흐름 도식화</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot purple"></div><div class="flow-line"></div></div>
+            <div class="flow-text">현재 인간 → 유전적/문화적/환경적 <b>엄청난 힘</b>을 가짐</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot"></div><div class="flow-line"></div></div>
+            <div class="flow-text">서로 연결된 존재 + 제한된 시간 안에 사는 개인</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot green"></div><div class="flow-line"></div></div>
+            <div class="flow-text">오늘의 결정 → 미래에 <b>광범위한 영향</b></div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot orange"></div><div class="flow-line"></div></div>
+            <div class="flow-text">이로쿼이족의 <em>7세대 관리</em> 원칙 사례</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot red"></div></div>
+            <div class="flow-text">조상의 <b>정원(혜택)</b>을 누리면서 후손의 <b>그늘(혜택)</b>을 빼앗지 마라</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sentence-section">
+        <div class="flow-title">📝 핵심 문장 분석</div>
+        <div class="sentence-item">
+          <div class="sentence-num">S3 · 핵심 + 함의</div>
+          <div class="sentence-orig">Our decisions today have far-reaching impacts that place a responsibility on us to become <span class="keyword">good ancestors</span>, to take the long view and <span class="keyword">time travel forward</span> to imagine the well-being of billions of people.</div>
+          <div class="sentence-ko">오늘 우리의 결정은 좋은 조상이 되라는 책임을 우리에게 맡기는 광범위한 영향을 미친다.</div>
+          <div class="sentence-note">time travel forward = 미래 세대의 삶을 상상하는 것 (비유적 표현)</div>
+        </div>
+        <div class="sentence-item">
+          <div class="sentence-num">S5 · 비유 (정원/그늘)</div>
+          <div class="sentence-orig">While we enjoy <span class="keyword">the gardens planted by our ancestors</span>, we must not steal <span class="keyword">the shade from our descendants</span>.</div>
+          <div class="sentence-ko">우리가 조상들에 의해 심어진 정원을 누리더라도, 우리는 후손들로부터 그늘을 빼앗아서는 안 된다.</div>
+          <div class="sentence-note">정원 = 과거 세대가 만든 혜택 / 그늘 = 미래 세대가 누려야 할 혜택</div>
+        </div>
+      </div>
+
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-yellow">함의 추론</div>
+          <div class="exam-point-text">정원/그늘 비유: 과거 혜택을 누리면서 미래 혜택을 빼앗지 말 것 → 세대 간 윤리적 책임</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-blue">7세대 관리</div>
+          <div class="exam-point-text">모든 결정이 7세대 후손에게 미치는 영향을 고려하라 → 현재 중심 사고의 위험성</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-green">어휘</div>
+          <div class="exam-point-text">far-reaching = extensive / stewardship = guardianship / embodied = physical / unprecedented = unparalleled</div>
+        </div>
+      </div>
+
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">unprecedented</div><div class="vocab-eq">= unparalleled</div><div class="vocab-ko">전례 없는</div></div>
+        <div class="vocab-item"><div class="vocab-en">embodied</div><div class="vocab-eq">= physical, corporeal</div><div class="vocab-ko">육체를 가진</div></div>
+        <div class="vocab-item"><div class="vocab-en">far-reaching</div><div class="vocab-eq">= extensive, profound</div><div class="vocab-ko">광범위한</div></div>
+        <div class="vocab-item"><div class="vocab-en">stewardship</div><div class="vocab-eq">= guardianship</div><div class="vocab-ko">관리, 청지기직</div></div>
+        <div class="vocab-item"><div class="vocab-en">ancestors</div><div class="vocab-eq">= forebears</div><div class="vocab-ko">조상</div></div>
+        <div class="vocab-item"><div class="vocab-en">descendant</div><div class="vocab-eq">= offspring</div><div class="vocab-ko">후손</div></div>
+        <div class="vocab-item"><div class="vocab-en">obligation</div><div class="vocab-eq">= duty, responsibility</div><div class="vocab-ko">의무</div></div>
+        <div class="vocab-item"><div class="vocab-en">deprive A of B</div><div class="vocab-eq">= rob A of B</div><div class="vocab-ko">A에게서 B를 빼앗다</div></div>
+      </div>
+
+      <div class="qa-section">
+        <div class="qa-title">❓ 핵심 문제</div>
+        <div class="qa-item">
+          <div class="qa-question" onclick="toggleQA(this)">
+            <div class="qa-q-num">Q1</div>
+            <div class="qa-q-text">The author argues that humans should ______ to ensure the well-being of future generations.</div>
+            <div class="qa-arrow">▾</div>
+          </div>
+          <div class="qa-answer">
+            <div class="answer-label">✓ 정답: C</div>
+            <div class="answer-choice wrong"><div class="choice-mark">A</div><div class="choice-text">prioritize immediate gratification</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">B</div><div class="choice-text">disregard historical traditions</div></div>
+            <div class="answer-choice correct"><div class="choice-mark">C ✓</div><div class="choice-text">adopt a long-term ethical perspective</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">D</div><div class="choice-text">minimize technological advancement</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">E</div><div class="choice-text">isolate themselves from global networks</div></div>
+            <div class="answer-explanation"><b>해설:</b> "take the long view" (장기적 관점), "seven generation stewardship" → 장기적 윤리 관점 채택이 핵심</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="qa-section">
+        <div class="qa-title">✅ T/F 문제</div>
+        <div class="tf-grid">
+          <div class="tf-item"><div class="tf-badge tf-t">T</div><div class="tf-text">Humans today possess unparalleled genetic and cultural capabilities compared to the past. → S1 지지</div></div>
+          <div class="tf-item"><div class="tf-badge tf-f">F</div><div class="tf-text">The passage suggests that humans exist solely as isolated physical beings. → S2에서 networked/part of humanity라고 함</div></div>
+          <div class="tf-item"><div class="tf-badge tf-f">F</div><div class="tf-text">Our present decisions exert negligible influence on future generations. → 정반대 (far-reaching impacts)</div></div>
+          <div class="tf-item"><div class="tf-badge tf-t">T</div><div class="tf-text">The concept of "seven generation stewardship" emphasizes long-term responsibility. → S4 지지</div></div>
+          <div class="tf-item"><div class="tf-badge tf-f">F</div><div class="tf-text">The author implies that benefiting from ancestors justifies ignoring future descendants. → S5에서 정반대</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 22번 ==================== -->
+<div id="section-p22" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-green">22</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-green">요지 추론</div>
+        <div class="passage-title">미각은 평생 바꿀 수 있다 — Neuroplasticity</div>
+        <div class="passage-subtitle">Taste Can Be Retrained Throughout Life</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>입맛은 타고나는 부분도 있지만, <b>평생 바꿀 수 있다.</b> — <em>Taste is not destiny; it is trainable.</em></p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item">
+          <div class="info-item-label">요지</div>
+          <p>어릴 때 식습관과 타고난 차이가 있어도, <b>반복 경험과 변화 의지</b>를 통해 미각은 바뀔 수 있다</p>
+        </div>
+        <div class="info-item">
+          <div class="info-item-label">핵심 메커니즘</div>
+          <p>뇌의 신경 가소성 (<b>Neuroplasticity</b>) = 뇌의 놀라운 적응력</p>
+        </div>
+        <div class="info-item">
+          <div class="info-item-label">빈칸 정답</div>
+          <p><b>Repeated exposure and a willingness to change</b> is the key.</p>
+        </div>
+      </div>
+
+      <div class="flow-section">
+        <div class="flow-title">🔄 흐름 도식화</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot"></div><div class="flow-line"></div></div>
+            <div class="flow-text">어릴 때 형성된 식습관 + 타고난 차이</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot orange"></div><div class="flow-line"></div></div>
+            <div class="flow-text">BUT 입맛은 완전히 고정되지 않음 → 이유: <em>Neuroplasticity(뇌가소성)</em></div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot green"></div><div class="flow-line"></div></div>
+            <div class="flow-text">반복해서 건강한 음식 접함 → 점점 익숙해짐</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot red"></div></div>
+            <div class="flow-text"><b>결국 건강한 음식도 좋아하게 됨</b></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sentence-section">
+        <div class="flow-title">📝 핵심 문장 분석</div>
+        <div class="sentence-item">
+          <div class="sentence-num">S1 · 주제문</div>
+          <div class="sentence-orig">Despite learned eating behaviors and inborn biological differences, taste preferences can be changed throughout our lives due to <span class="keyword">neuroplasticity</span>, our brain's amazing adaptability.</div>
+          <div class="sentence-ko">학습된 섭식 행동과 타고난 생물학적 차이에도 불구하고, 맛 선호도는 신경 가소성 덕분에 인생 전체에 걸쳐 변화될 수 있다.</div>
+          <div class="sentence-note">Despite 양보구문 → 주제 반전! "할 수 있다"가 핵심</div>
+        </div>
+        <div class="sentence-item">
+          <div class="sentence-num">S6 · 빈칸 (핵심 결론)</div>
+          <div class="sentence-orig"><span class="fill-blank">Repeated exposure</span> and <span class="fill-blank">a willingness to change</span> is the key.</div>
+          <div class="sentence-ko">반복된 경험과 변화하려는 의지가 핵심이다.</div>
+          <div class="sentence-note">빈칸에 들어갈 두 가지 핵심: ① repeated exposure ② willingness to change</div>
+        </div>
+      </div>
+
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-yellow">요지</div>
+          <div class="exam-point-text">학습된 식습관과 타고난 차이가 있어도, 반복 경험과 변화 의지를 통해 미각은 바꿀 수 있다</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-blue">빈칸</div>
+          <div class="exam-point-text">S6: "Repeated exposure and a willingness to change" — 두 가지 모두 필요</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-green">예시</div>
+          <div class="exam-point-text">흰빵/흰쌀 → 통곡물로 바꾸면 견과 풍미와 씹는 식감을 <b>점진적으로</b> 선호하게 됨 (S5)</div>
+        </div>
+      </div>
+
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">neuroplasticity</div><div class="vocab-eq">= brain adaptability</div><div class="vocab-ko">신경 가소성</div></div>
+        <div class="vocab-item"><div class="vocab-en">inborn</div><div class="vocab-eq">= innate, inherent</div><div class="vocab-ko">타고난</div></div>
+        <div class="vocab-item"><div class="vocab-en">adaptability</div><div class="vocab-eq">= flexibility</div><div class="vocab-ko">적응성</div></div>
+        <div class="vocab-item"><div class="vocab-en">adventurous</div><div class="vocab-eq">= open-minded, daring</div><div class="vocab-ko">모험적인</div></div>
+        <div class="vocab-item"><div class="vocab-en">willingness</div><div class="vocab-eq">= readiness</div><div class="vocab-ko">자발성, 의지</div></div>
+        <div class="vocab-item"><div class="vocab-en">processed</div><div class="vocab-eq">= refined</div><div class="vocab-ko">정제된, 가공된</div></div>
+        <div class="vocab-item"><div class="vocab-en">nutritious food</div><div class="vocab-eq">= wholesome food</div><div class="vocab-ko">영양가 있는 음식</div></div>
+        <div class="vocab-item"><div class="vocab-en">preferences</div><div class="vocab-eq">= inclination</div><div class="vocab-ko">선호</div></div>
+      </div>
+
+      <div class="qa-section">
+        <div class="qa-title">❓ 핵심 문제</div>
+        <div class="qa-item">
+          <div class="qa-question" onclick="toggleQA(this)">
+            <div class="qa-q-num">Q1</div>
+            <div class="qa-q-text">Which of the following can be best inferred from the passage?</div>
+            <div class="qa-arrow">▾</div>
+          </div>
+          <div class="qa-answer">
+            <div class="answer-label">✓ 정답: ④</div>
+            <div class="answer-choice wrong"><div class="choice-mark">①</div><div class="choice-text">Adults are less capable than children of forming new food preferences.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">②</div><div class="choice-text">People should avoid whole grains until they naturally enjoy them.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">③</div><div class="choice-text">Taste change requires neither effort nor conscious intention.</div></div>
+            <div class="answer-choice correct"><div class="choice-mark">④ ✓</div><div class="choice-text">Unhealthy eating habits may be improved through gradual retraining of taste.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">⑤</div><div class="choice-text">Biological differences completely determine long-term diet choices.</div></div>
+            <div class="answer-explanation"><b>해설:</b> S3에서 "amazing news for those eager to break poor diet habits" → 나쁜 식습관 개선 가능. S6 "repeated exposure" = gradual retraining</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 23번 ==================== -->
+<div id="section-p23" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-orange">23</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-orange">주제 추론</div>
+        <div class="passage-title">청소년의 동조성: 14세 정점 → 이후 감소</div>
+        <div class="passage-subtitle">Age-Dependent Variations in Adolescent Conformity</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>청소년의 동조성은 <b>14세 무렵 최고</b>에 이르렀다가 이후 감소하며, 나이 들수록 독립적으로 사고한다.</p>
+      </div>
+
+      <div class="flow-section">
+        <div class="flow-title">🔄 흐름 도식화</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot"></div><div class="flow-line"></div></div>
+            <div class="flow-text">연구 설계: 청소년을 집단 의견과 충돌하는 선택 상황에 배치</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot orange"></div><div class="flow-line"></div></div>
+            <div class="flow-text">결과: 모든 나이가 똑같이 순응하지 않음 → <b>14세 무렵 순응 최고조</b></div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot green"></div><div class="flow-line"></div></div>
+            <div class="flow-text">이후 감소 → <b>16~17세</b>: 자기 의견 더 잘 옹호</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot red"></div></div>
+            <div class="flow-text">또래 집단의 영향은 나이에 따라 다름 → 성숙 = <b>더 resilient</b>해짐</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sentence-section">
+        <div class="flow-title">📝 핵심 문장 분석</div>
+        <div class="sentence-item">
+          <div class="sentence-num">S2 · 빈칸 포인트</div>
+          <div class="sentence-orig">The fascinating thing about the results is that <span class="fill-blank">conformity is not spread equally across all age groups</span>.</div>
+          <div class="sentence-ko">이런 연구들의 결과에 관한 흥미로운 점은 순응이 모든 연령 집단에 걸쳐 고르게 퍼져 있지 않다는 것이다.</div>
+          <div class="sentence-note">핵심 내용: conformity varies by age → 빈칸 출제 가능</div>
+        </div>
+        <div class="sentence-item">
+          <div class="sentence-num">S7 · 함의</div>
+          <div class="sentence-orig">As young people mature, they become more <span class="keyword">resilient</span>, and more able to defend their opinions as individuals.</div>
+          <div class="sentence-ko">청소년이 성숙해짐에 따라 더 회복 탄력적이게 되고, 개인으로서 자신의 의견을 방어하는 것을 더 잘 할 수 있게 된다.</div>
+          <div class="sentence-note">resilient here = 또래 압력에 덜 흔들리고 자기 의견을 유지하는 힘이 커지는 것</div>
+        </div>
+      </div>
+
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-yellow">주제</div>
+          <div class="exam-point-text">청소년의 동조성은 나이에 따라 변화함 (14세 peak → 감소)</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-blue">핵심 숫자</div>
+          <div class="exam-point-text"><b>14세</b> = conformity peak / <b>16~17세</b> = disagree with group, stand up for own opinion</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-green">어휘</div>
+          <div class="exam-point-text">stand up for = support, advocate / go along with = comply with / evenly distributed = equally shared</div>
+        </div>
+      </div>
+
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">conformity</div><div class="vocab-eq">= compliance, agreement</div><div class="vocab-ko">동조, 순응</div></div>
+        <div class="vocab-item"><div class="vocab-en">peak</div><div class="vocab-eq">= climax, summit</div><div class="vocab-ko">정점</div></div>
+        <div class="vocab-item"><div class="vocab-en">stand up for</div><div class="vocab-eq">= support, advocate</div><div class="vocab-ko">옹호하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">go along with</div><div class="vocab-eq">= comply with</div><div class="vocab-ko">따르다</div></div>
+        <div class="vocab-item"><div class="vocab-en">resilient</div><div class="vocab-eq">= tough, adaptive</div><div class="vocab-ko">회복 탄력적인</div></div>
+        <div class="vocab-item"><div class="vocab-en">tendency</div><div class="vocab-eq">= inclination, trend</div><div class="vocab-ko">경향</div></div>
+      </div>
+
+      <div class="qa-section">
+        <div class="qa-title">❓ 핵심 문제</div>
+        <div class="qa-item">
+          <div class="qa-question" onclick="toggleQA(this)">
+            <div class="qa-q-num">Q1</div>
+            <div class="qa-q-text">The passage suggests that conformity among teenagers ______ as they grow older after reaching its peak.</div>
+            <div class="qa-arrow">▾</div>
+          </div>
+          <div class="qa-answer">
+            <div class="answer-label">✓ 정답: ③</div>
+            <div class="answer-choice wrong"><div class="choice-mark">①</div><div class="choice-text">intensifies continuously</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">②</div><div class="choice-text">remains unchanged</div></div>
+            <div class="answer-choice correct"><div class="choice-mark">③ ✓</div><div class="choice-text">gradually diminishes</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">④</div><div class="choice-text">becomes unpredictable</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">⑤</div><div class="choice-text">completely disappears</div></div>
+            <div class="answer-explanation"><b>해설:</b> S4 "After that, this tendency decreases" → gradually diminishes가 정답. 완전히 사라지는 게 아님 (⑤ 오류)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 24번 ==================== -->
+<div id="section-p24" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-red">24</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-red">제목 추론</div>
+        <div class="passage-title">Temptation Bundling — 즐거움 + 의무 결합으로 행동 변화</div>
+        <div class="passage-subtitle">Leveraging Habit Pairing for Behavioral Change</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>습관을 없애기보다 <b>즐거운 활동과 결합</b>하면 원하는 행동을 더 효과적으로 지속할 수 있다.</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-item">
+          <div class="info-item-label">핵심 개념</div>
+          <p><b>Temptation Bundling</b> = 즐거운 행동 + 하기 싫지만 필요한 행동을 묶는 전략</p>
+        </div>
+        <div class="info-item">
+          <div class="info-item-label">실험 결과</div>
+          <p>오디오북 ↔ 헬스장 결합 → 방문 가능성 <b>51% 증가</b></p>
+        </div>
+        <div class="info-item">
+          <div class="info-item-label">놀라운 결과</div>
+          <p>실험 후에도 2/3가 <b>헬스장에서만 오디오북</b> 제한 유지 선택</p>
+        </div>
+      </div>
+
+      <div class="flow-section">
+        <div class="flow-title">🔄 실험 흐름</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot"></div><div class="flow-line"></div></div>
+            <div class="flow-text">Katy Milkman 교수 실험: <b>"Holding the Hunger Games Hostage at the Gym"</b></div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot orange"></div><div class="flow-line"></div></div>
+            <div class="flow-text">참가자: 헬스장에서만 오디오 기기 접근 가능 (제한)</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot green"></div><div class="flow-line"></div></div>
+            <div class="flow-text">결과: 헬스장 방문 <em>51% 더 높음</em></div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot red"></div></div>
+            <div class="flow-text">실험 후: <b>2/3가 제한 계속 유지 선택</b> (자발적!)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-yellow">제목</div>
+          <div class="exam-point-text">Leveraging Habit Pairing for Behavioral Change / Pairing Pleasure with Effort</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-blue">핵심 전략</div>
+          <div class="exam-point-text">Temptation bundling = 즐거운 습관 + 하기 싫지만 필요한 행동 결합</div>
+        </div>
+        <div class="exam-point-item">
+          <div class="exam-point-tag tag-red">추론 포인트</div>
+          <div class="exam-point-text">잘 설계된 제한이 역설적으로 행동 지속을 강화함 (2/3가 자발적 유지)</div>
+        </div>
+      </div>
+
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">temptation bundling</div><div class="vocab-eq">= strategic pairing</div><div class="vocab-ko">유혹 묶기</div></div>
+        <div class="vocab-item"><div class="vocab-en">attach A to B</div><div class="vocab-eq">= link A to B</div><div class="vocab-ko">A를 B와 결합하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">put off</div><div class="vocab-eq">= postpone, delay</div><div class="vocab-ko">미루다</div></div>
+        <div class="vocab-item"><div class="vocab-en">held hostage</div><div class="vocab-eq">= restricted access</div><div class="vocab-ko">볼모로 잡힌</div></div>
+        <div class="vocab-item"><div class="vocab-en">opted</div><div class="vocab-eq">= chose, selected</div><div class="vocab-ko">선택했다</div></div>
+        <div class="vocab-item"><div class="vocab-en">essential</div><div class="vocab-eq">= crucial, indispensable</div><div class="vocab-ko">필수적인</div></div>
+      </div>
+
+      <div class="qa-section">
+        <div class="qa-title">❓ 핵심 문제</div>
+        <div class="qa-item">
+          <div class="qa-question" onclick="toggleQA(this)">
+            <div class="qa-q-num">Q1</div>
+            <div class="qa-q-text">The core strategy described in the passage is best summarized as ______.</div>
+            <div class="qa-arrow">▾</div>
+          </div>
+          <div class="qa-answer">
+            <div class="answer-label">✓ 정답: C</div>
+            <div class="answer-choice wrong"><div class="choice-mark">A</div><div class="choice-text">eliminating all forms of habitual behavior</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">B</div><div class="choice-text">replacing cognitive processes with external motivation</div></div>
+            <div class="answer-choice correct"><div class="choice-mark">C ✓</div><div class="choice-text">integrating pleasurable activities with less desirable tasks</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">D</div><div class="choice-text">avoiding dependency on psychological reinforcement</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">E</div><div class="choice-text">discouraging routine formation altogether</div></div>
+            <div class="answer-explanation"><b>해설:</b> temptation bundling의 핵심 = 즐거운 활동(오디오북)과 덜 즐거운 활동(운동)을 통합(integrating)하는 것</div>
+          </div>
+        </div>
+        <div class="qa-item">
+          <div class="qa-question" onclick="toggleQA(this)">
+            <div class="qa-q-num">Q3</div>
+            <div class="qa-q-text">Which of the following can be best inferred from the passage?</div>
+            <div class="qa-arrow">▾</div>
+          </div>
+          <div class="qa-answer">
+            <div class="answer-label">✓ 정답: ③</div>
+            <div class="answer-choice wrong"><div class="choice-mark">①</div><div class="choice-text">Habits should be regarded as harmful mechanisms.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">②</div><div class="choice-text">People are unlikely to maintain routines without financial compensation.</div></div>
+            <div class="answer-choice correct"><div class="choice-mark">③ ✓</div><div class="choice-text">A well-designed restriction may paradoxically increase people's willingness to continue a beneficial behavior.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">④</div><div class="choice-text">Success of exercise programs depends on whether participants enjoy physical pain.</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">⑤</div><div class="choice-text">Most people naturally prefer discipline to entertainment.</div></div>
+            <div class="answer-explanation"><b>해설:</b> S8에서 실험 후에도 2/3가 제한을 자발적으로 유지하려 했음 → 잘 설계된 제한이 역설적으로 행동 지속을 강화</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 29번~41-42번 간략 카드 섹션들 -->
+
+<div id="section-p29" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-blue">29</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-blue">어법</div>
+        <div class="passage-title">개념적 모델 — 폴더 아이콘은 실재가 아닌 효과적 개념화</div>
+        <div class="passage-subtitle">Useful Illusions Behind Digital Interfaces</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>인간은 복잡한 디지털 시스템을 <b>정확한 실체가 아닌 다루기 쉬운 단순한 모형</b>으로 이해한다.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item"><div class="info-item-label">핵심 개념</div><p><b>Conceptual model</b> = 작동 원리를 설명하는 단순화된 모델. 유용하기만 하면 완전하거나 정확할 필요 없음</p></div>
+        <div class="info-item"><div class="info-item-label">핵심 포인트</div><p>폴더 아이콘 = 실제 폴더가 있는 게 아님 → <b>effective conceptualization</b></p></div>
+        <div class="info-item"><div class="info-item-label">클라우드 예시</div><p>이메일 내용이 내 기기에 있는 것처럼 보이지만 실제로는 <b>먼 곳의 서버</b>에 저장됨</p></div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">어법 핵심</div><div class="exam-point-text">It doesn't have to be complete or even accurate <b>as long as</b> it is useful. → as long as = provided that (조건)</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">빈칸</div><div class="exam-point-text">S4: In fact, there are no folders inside the computer — those are <b>effective conceptualizations</b> designed to make them easier to use.</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-red">함의</div><div class="exam-point-text">우리가 화면에서 보는 것이 리터럴(literal)한 실재가 아니라 <b>은유적(metaphorical) 표현</b>임</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">conceptual model</div><div class="vocab-eq">= mental framework</div><div class="vocab-ko">개념적 모델</div></div>
+        <div class="vocab-item"><div class="vocab-en">simplified</div><div class="vocab-eq">= reduced, streamlined</div><div class="vocab-ko">단순화된</div></div>
+        <div class="vocab-item"><div class="vocab-en">coherent</div><div class="vocab-eq">= unified, integrated</div><div class="vocab-ko">일관된</div></div>
+        <div class="vocab-item"><div class="vocab-en">consist of</div><div class="vocab-eq">= be composed of</div><div class="vocab-ko">~로 이루어지다</div></div>
+        <div class="vocab-item"><div class="vocab-en">confusion</div><div class="vocab-eq">= bewilderment</div><div class="vocab-ko">혼란</div></div>
+        <div class="vocab-item"><div class="vocab-en">located</div><div class="vocab-eq">= situated, placed</div><div class="vocab-ko">위치한</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 30번 -->
+<div id="section-p30" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-purple">30</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-purple">어휘</div>
+        <div class="passage-title">걷기의 역설 — 개발도상국 vs 선진국</div>
+        <div class="passage-subtitle">The Paradox of Walking Across Different Societies</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>걷기는 동일한 행동이지만 개발도상국에서는 <b>피할 수 없는 부담</b>, 선진국에서는 <b>선택적 건강 행위</b>다.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item"><div class="info-item-label">개발도상국</div><p>교통 인프라 부족 → 걷기 = <b>unavoidable burden</b> (생산 능력 소모)</p></div>
+        <div class="info-item"><div class="info-item-label">선진국</div><p>걷기 = efficient, healthful, natural → 하지만 <b>러닝머신</b>으로 재현하는 아이러니!</p></div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">어휘 (빈칸)</div><div class="exam-point-text">S3: Walking under those conditions is an <b>unavoidable</b> burden (= inevitable) that consumes productive capability.</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-red">아이러니</div><div class="exam-point-text">S6: 러닝머신 = 거리에서 이동 목적으로 걸으면 충분히 할 수 있는 것을 기계로 재현 → 역설</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">삽입문</div><div class="exam-point-text">S4: "In North America and Western Europe... walking is efficient, healthful, and natural." → 앞뒤 대조 연결</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">principal</div><div class="vocab-eq">= primary, main</div><div class="vocab-ko">주요한</div></div>
+        <div class="vocab-item"><div class="vocab-en">constraint</div><div class="vocab-eq">= limitation, restriction</div><div class="vocab-ko">제약</div></div>
+        <div class="vocab-item"><div class="vocab-en">expend</div><div class="vocab-eq">= consume, use up</div><div class="vocab-ko">소모하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">unavoidable</div><div class="vocab-eq">= inevitable</div><div class="vocab-ko">피할 수 없는</div></div>
+        <div class="vocab-item"><div class="vocab-en">simulate</div><div class="vocab-eq">= imitate, replicate</div><div class="vocab-ko">모의 재현하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">reverse</div><div class="vocab-eq">= change back, overturn</div><div class="vocab-ko">되돌리다</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 31~42번 간략 섹션들 -->
+<div id="section-p31" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-green">31</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-green">빈칸 추론</div>
+        <div class="passage-title">장난감 과잉 → 선택 마비 → 창의성 저하</div>
+        <div class="passage-subtitle">Decluttering a Play Space to Foster Creativity</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>아이의 놀이 공간에 장난감이 너무 많으면 <b>선택이 마비</b>되어 창의적 놀이가 줄어든다. → <b>streamlining</b> 필요</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item"><div class="info-item-label">핵심 메시지</div><p><b>Less is more</b> for children's play spaces</p></div>
+        <div class="info-item"><div class="info-item-label">비유</div><p>옷장에 옷이 가득한 여성: "입을 것이 아무것도 없다" = <b>paradox of abundance</b></p></div>
+        <div class="info-item"><div class="info-item-label">빈칸</div><p>You want your kids to feel inspired and imaginative — not overcome with <b>indecision</b>.</p></div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">빈칸</div><div class="exam-point-text">S7: "overcome with <b>indecision</b>" = paralyzed by uncertainty / not inspired</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">역설</div><div class="exam-point-text">paradox of abundance: 선택지가 많을수록 오히려 만족도↓ / 혼란↑</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-green">흐름</div><div class="exam-point-text">clutter → overwhelmed → indecision → streamline → inspired & imaginative</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">overwhelmed</div><div class="vocab-eq">= overloaded, swamped</div><div class="vocab-ko">압도된</div></div>
+        <div class="vocab-item"><div class="vocab-en">streamline</div><div class="vocab-eq">= simplify, declutter</div><div class="vocab-ko">단순화하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">indecision</div><div class="vocab-eq">= hesitation, wavering</div><div class="vocab-ko">우유부단함</div></div>
+        <div class="vocab-item"><div class="vocab-en">revision</div><div class="vocab-eq">= reorganizing</div><div class="vocab-ko">수정, 재구성</div></div>
+        <div class="vocab-item"><div class="vocab-en">imaginative</div><div class="vocab-eq">= creative, inventive</div><div class="vocab-ko">상상력이 풍부한</div></div>
+        <div class="vocab-item"><div class="vocab-en">anxiety</div><div class="vocab-eq">= worry, unease</div><div class="vocab-ko">불안</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="section-p32" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-orange">32</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-orange">빈칸 추론</div>
+        <div class="passage-title">능력의 착각 — 익숙함 ≠ 진짜 이해</div>
+        <div class="passage-subtitle">The Illusion of Knowing Through Familiarity</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>학생들은 단순한 <b>익숙함</b>을 이해로 착각하지만, <b>가르치는 태도</b>를 통해 진정한 숙달에 도달할 수 있다.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item"><div class="info-item-label">핵심 개념</div><p><b>Illusion of competence</b> = 인식(recognition) ≠ 실제 이해</p></div>
+        <div class="info-item"><div class="info-item-label">해결책</div><p>가상 학생 가르치기 / 또래 가르치기 / <b>Feynman Technique</b> / 설명 쓰기</p></div>
+        <div class="info-item"><div class="info-item-label">빈칸 1</div><p>Students often <b>mistake familiarity with true mastery</b></p></div>
+        <div class="info-item"><div class="info-item-label">빈칸 2</div><p>creating a dangerous <b>"illusion of competence"</b></p></div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">빈칸</div><div class="exam-point-text">S1: mistake <b>familiarity</b> with true <b>mastery</b> / dangerous "<b>illusion of competence</b>"</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">추론</div><div class="exam-point-text">수동적 공부 → 능력 착각 → 시험에서 실패. 능동적 학습(teaching) → 진짜 이해</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-red">NOT 언급된 것</div><div class="exam-point-text">반복 읽기를 통한 암기(③)는 효과적 전략으로 언급되지 않음</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">familiarity</div><div class="vocab-eq">= acquaintance</div><div class="vocab-ko">익숙함</div></div>
+        <div class="vocab-item"><div class="vocab-en">mastery</div><div class="vocab-eq">= expertise, proficiency</div><div class="vocab-ko">숙달</div></div>
+        <div class="vocab-item"><div class="vocab-en">illusion</div><div class="vocab-eq">= misconception, delusion</div><div class="vocab-ko">착각</div></div>
+        <div class="vocab-item"><div class="vocab-en">recall</div><div class="vocab-eq">= retrieve, remember</div><div class="vocab-ko">회상하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">passive</div><div class="vocab-eq">= inactive, receptive</div><div class="vocab-ko">수동적인</div></div>
+        <div class="vocab-item"><div class="vocab-en">solid</div><div class="vocab-eq">= strong, firm</div><div class="vocab-ko">탄탄한</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="section-p33" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-red">33</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-red">빈칸 추론</div>
+        <div class="passage-title">수메르인의 추상적 숫자 발명 — 지적 도약</div>
+        <div class="passage-subtitle">The Birth of Abstract Numbers</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>수메르인은 수를 <b>사물에서 분리</b>하여 독립적인 추상 개념으로 발전시키는 지적 도약을 이루었다.</p>
+      </div>
+      <div class="flow-section">
+        <div class="flow-title">🔄 발전 과정</div>
+        <div class="flow-steps">
+          <div class="flow-step"><div class="flow-connector"><div class="flow-dot"></div><div class="flow-line"></div></div><div class="flow-text">처음: 물고기 5마리 → 물고기 그림 5개 (1:1 대응)</div></div>
+          <div class="flow-step"><div class="flow-connector"><div class="flow-dot orange"></div><div class="flow-line"></div></div><div class="flow-text">발전: <b>숫자 기호(5) + 물고기 기호</b> 분리</div></div>
+          <div class="flow-step"><div class="flow-connector"><div class="flow-dot green"></div><div class="flow-line"></div></div><div class="flow-text">더 큰 발전: 같은 숫자(5)를 소, 기름 단지에도 적용</div></div>
+          <div class="flow-step"><div class="flow-connector"><div class="flow-dot red"></div></div><div class="flow-text">결론: <b>emancipated number</b> = 특정 사물에서 해방된 독립적 숫자 개념</div></div>
+        </div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">빈칸</div><div class="exam-point-text">S3: "first great intellectual leap came from <b>separating the number from the object</b>"</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">핵심 어휘</div><div class="exam-point-text">emancipated number = liberated / independent number = 사물에 구애받지 않는 숫자</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-red">함의</div><div class="exam-point-text">추상적 사고 = 주요 인지 발전. 지금은 당연하지만 당시엔 intellectually new and extremely powerful</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">intellectual leap</div><div class="vocab-eq">= breakthrough</div><div class="vocab-ko">지적 도약</div></div>
+        <div class="vocab-item"><div class="vocab-en">emancipated</div><div class="vocab-eq">= liberated, independent</div><div class="vocab-ko">해방된</div></div>
+        <div class="vocab-item"><div class="vocab-en">numeral</div><div class="vocab-eq">= digit, figure</div><div class="vocab-ko">숫자 기호</div></div>
+        <div class="vocab-item"><div class="vocab-en">take for granted</div><div class="vocab-eq">= accept without question</div><div class="vocab-ko">당연하게 여기다</div></div>
+        <div class="vocab-item"><div class="vocab-en">separate</div><div class="vocab-eq">= detach, isolate</div><div class="vocab-ko">분리하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">abstract</div><div class="vocab-eq">= conceptual, theoretical</div><div class="vocab-ko">추상적인</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="section-p34" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-blue">34</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-blue">빈칸 추론</div>
+        <div class="passage-title">내집단 모방 — 효율이 아닌 집단 규범을 위해</div>
+        <div class="passage-subtitle">Imitation Beyond Preference: Conformity to Ingroup Norms</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>사람들은 효율성보다 <b>집단 규범에 따르기 위해</b>, 개인 호불호와 상관없이 내집단 행동을 모방한다.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item"><div class="info-item-label">핵심 실험</div><p>손목밴드 색으로 내/외집단 구분 → 싫어하는 내집단 구성원도 여전히 모방</p></div>
+        <div class="info-item"><div class="info-item-label">빈칸 핵심</div><p>overimitation → 효율적으로 여는 법(X) → <b>proper way / conforming to ingroup norms</b></p></div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">빈칸</div><div class="exam-point-text">S8: overimitation reveals we are NOT copying to learn how to open a box <b>most efficiently</b></div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">빈칸</div><div class="exam-point-text">S9: We want to learn how to do it in the <b>proper way</b> — <b>conforming to the rules and conventions of the ingroup</b></div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-red">핵심 추론</div><div class="exam-point-text">감정(좋고/싫음)보다 집단 소속이 더 큰 영향 → group membership > personal evaluation</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">antisocial</div><div class="vocab-eq">= disruptive, deviant</div><div class="vocab-ko">반사회적인</div></div>
+        <div class="vocab-item"><div class="vocab-en">prosocial</div><div class="vocab-eq">= cooperative</div><div class="vocab-ko">친사회적인</div></div>
+        <div class="vocab-item"><div class="vocab-en">conform</div><div class="vocab-eq">= comply, adhere</div><div class="vocab-ko">따르다, 순응하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">copy</div><div class="vocab-eq">= emulate, imitate, mimic</div><div class="vocab-ko">따라하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">distinguish</div><div class="vocab-eq">= differentiate</div><div class="vocab-ko">구별하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">tendency</div><div class="vocab-eq">= inclination, propensity</div><div class="vocab-ko">경향</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="section-p35" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-purple">35</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-purple">무관한 문장</div>
+        <div class="passage-title">Set Point 이론 — 어릴 때 지방세포 수가 성인 식욕 결정</div>
+        <div class="passage-subtitle">Set Point Theory and Body Fat</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>어릴 때 형성된 <b>지방세포 수</b>와 <b>set point</b>가 성인의 식욕과 체중 조절에 영향을 준다.</p>
+      </div>
+      <div class="flow-section">
+        <div class="flow-title">🔄 Set Point 메커니즘</div>
+        <div class="flow-steps">
+          <div class="flow-step"><div class="flow-connector"><div class="flow-dot"></div><div class="flow-line"></div></div><div class="flow-text">어릴 때 체중↑ → 지방세포 수↑ (성인이 되어도 수 고정)</div></div>
+          <div class="flow-step"><div class="flow-connector"><div class="flow-dot orange"></div><div class="flow-line"></div></div><div class="flow-text">성인: 살 찌면 세포 커짐 / 살 빠지면 세포 작아짐</div></div>
+          <div class="flow-step"><div class="flow-connector"><div class="flow-dot red"></div><div class="flow-line"></div></div><div class="flow-text">세포가 너무 작아지면 → <b>"배고파!" 신호 → 뇌에 전달</b></div></div>
+          <div class="flow-step"><div class="flow-connector"><div class="flow-dot green"></div></div><div class="flow-text">지방세포 많을수록 신호 강함 → 다이어트 더 힘듦</div></div>
+        </div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">무관한 문장</div><div class="exam-point-text">지문 흐름: set point theory 설명 → 어릴 때 지방세포 → 성인 식욕. 이 흐름에서 벗어난 문장 찾기</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">빈칸</div><div class="exam-point-text">S4: set point = <b>trigger</b> that sends message to brain saying fat cells are getting too thin</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-red">추론</div><div class="exam-point-text">어릴 때 날씬했던 사람 → 지방세포 수 적음 → set point 낮음 → 다이어트 더 쉬울 수 있음</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">stable</div><div class="vocab-eq">= steady, constant</div><div class="vocab-ko">안정된, 고정된</div></div>
+        <div class="vocab-item"><div class="vocab-en">trigger</div><div class="vocab-eq">= cause, spark</div><div class="vocab-ko">촉발시키다, 방아쇠</div></div>
+        <div class="vocab-item"><div class="vocab-en">battle with</div><div class="vocab-eq">= struggle with</div><div class="vocab-ko">~와 싸우다</div></div>
+        <div class="vocab-item"><div class="vocab-en">quantity</div><div class="vocab-eq">= amount, volume</div><div class="vocab-ko">양, 수량</div></div>
+        <div class="vocab-item"><div class="vocab-en">gain weight</div><div class="vocab-eq">= put on weight</div><div class="vocab-ko">체중 증가</div></div>
+        <div class="vocab-item"><div class="vocab-en">concept</div><div class="vocab-eq">= idea, notion</div><div class="vocab-ko">개념</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="section-p36" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-green">36</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-green">순서 배열</div>
+        <div class="passage-title">"Less is More"의 역설 — 단순화가 기능을 숨겼다</div>
+        <div class="passage-subtitle">The Hidden Cost of "Less Is More" in Modern Design</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>단순화를 추구하는 사고가 발전을 가져왔지만, <b>기능을 숨겨</b> 사용 편의성을 떨어뜨렸다.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item"><div class="info-item-label">순서</div><p>주제문(1,2,3) → <b>(B)</b>: 시구에서 유래, 단순이 더 낫다 → <b>(C)</b>: but 이 사고가 관습을 소멸시킴 → <b>(A)</b>: 버튼 제거 → 현재 폰</p></div>
+        <div class="info-item"><div class="info-item-label">요약</div><p>"less is more" 추구 → 버튼 제거 → 기능이 3점 메뉴·다층 폴더 속으로 <b>사라짐</b></p></div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">순서</div><div class="exam-point-text">올바른 순서: <b>(B) → (C) → (A)</b> · B: 유래 → C: 역효과 인식 → A: 구체적 예시</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">핵심 어휘</div><div class="exam-point-text">extinguish = eliminate, remove 소멸시키다 / catchphrase = slogan, motto</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">catchphrase</div><div class="vocab-eq">= slogan, motto</div><div class="vocab-ko">유행어</div></div>
+        <div class="vocab-item"><div class="vocab-en">extinguish</div><div class="vocab-eq">= eliminate, remove</div><div class="vocab-ko">소멸시키다</div></div>
+        <div class="vocab-item"><div class="vocab-en">massive</div><div class="vocab-eq">= huge, enormous</div><div class="vocab-ko">거대한</div></div>
+        <div class="vocab-item"><div class="vocab-en">tangled</div><div class="vocab-eq">= intricate, complicated</div><div class="vocab-ko">뒤엉킨</div></div>
+        <div class="vocab-item"><div class="vocab-en">multilayered</div><div class="vocab-eq">= layered, stratified</div><div class="vocab-ko">다층의</div></div>
+        <div class="vocab-item"><div class="vocab-en">recognize</div><div class="vocab-eq">= identify, acknowledge</div><div class="vocab-ko">인식하다</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="section-p37" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-orange">37</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-orange">순서 배열</div>
+        <div class="passage-title">플라스틱 산업 — 환경 책임을 소비자에게 전가</div>
+        <div class="passage-subtitle">How Plastics Became Embedded in Everyday Life</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>플라스틱 산업은 환경 문제의 <b>책임을 소비자에게 돌리고</b>, 재활용을 해결책처럼 내세웠다.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item"><div class="info-item-label">올바른 순서</div><p>(C): 플라스틱 도처에 → (B): 환경 영향 인식, 환경 운동 시작 → (A): 산업의 대응, 재활용 캠페인</p></div>
+        <div class="info-item"><div class="info-item-label">핵심 빈칸</div><p>S5: "This dream came with <b>a price</b>" → 편리함에는 환경 비용이 따름</p></div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">순서</div><div class="exam-point-text"><b>(C) → (B) → (A)</b> · 플라스틱 확산 → 환경 인식 → 업계의 재활용 홍보 전략</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-red">추론</div><div class="exam-point-text">재활용 캠페인 = 환경 문제를 해결하려는 게 아니라 <b>소비자에게 책임 전가</b>하는 전략</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">rooted</div><div class="vocab-eq">= embedded, entrenched</div><div class="vocab-ko">깊이 뿌리내린</div></div>
+        <div class="vocab-item"><div class="vocab-en">sustainably</div><div class="vocab-eq">= eco-friendly</div><div class="vocab-ko">지속 가능하게</div></div>
+        <div class="vocab-item"><div class="vocab-en">explosion</div><div class="vocab-eq">= surge, boom</div><div class="vocab-ko">급격한 증가</div></div>
+        <div class="vocab-item"><div class="vocab-en">prosperity</div><div class="vocab-eq">= affluence, wealth</div><div class="vocab-ko">번영</div></div>
+        <div class="vocab-item"><div class="vocab-en">adoption</div><div class="vocab-eq">= acceptance</div><div class="vocab-ko">채택, 도입</div></div>
+        <div class="vocab-item"><div class="vocab-en">symbolize</div><div class="vocab-eq">= represent, embody</div><div class="vocab-ko">상징하다</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="section-p38" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-red">38</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-red">문장 삽입</div>
+        <div class="passage-title">쿤의 패러다임 — 과학 진보는 수평적 전환이다</div>
+        <div class="passage-subtitle">Scientific Progress as a Paradigm Shift</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>과학적 진보 = 더 정확해지는 것(수직적)(X) → <b>세계를 보는 관점의 전환</b>(수평적)(O)</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item"><div class="info-item-label">삽입 문장</div><p>"Rather, it is a <b>horizontal shift</b> from one 'way of seeing the world' to another." → S5 다음에 삽입</p></div>
+        <div class="info-item"><div class="info-item-label">현미경 예시</div><p>현미경을 봐도 사전 지식이 없으면 의미 없음 → 관찰은 패러다임에 의존</p></div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">삽입 위치</div><div class="exam-point-text">S5: "not a movement from a less to a more accurate paradigm" → 삽입: "Rather, it is a horizontal shift..."</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">핵심 대조</div><div class="exam-point-text">수직적 진보(X: 덜 정확 → 더 정확) vs 수평적 전환(O: 한 관점 → 다른 관점)</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-red">함의</div><div class="exam-point-text">과학적 지식은 객관적 누적이 아니라 <b>패러다임에 따라 해석</b>됨</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">paradigm</div><div class="vocab-eq">= framework, model</div><div class="vocab-ko">패러다임, 사고 체계</div></div>
+        <div class="vocab-item"><div class="vocab-en">embedded</div><div class="vocab-eq">= ingrained, inherent</div><div class="vocab-ko">내재된</div></div>
+        <div class="vocab-item"><div class="vocab-en">exacting</div><div class="vocab-eq">= rigorous, demanding</div><div class="vocab-ko">엄밀한</div></div>
+        <div class="vocab-item"><div class="vocab-en">sensible</div><div class="vocab-eq">= meaningful, coherent</div><div class="vocab-ko">이치에 맞는</div></div>
+        <div class="vocab-item"><div class="vocab-en">undertake</div><div class="vocab-eq">= embark on, initiate</div><div class="vocab-ko">착수하다</div></div>
+        <div class="vocab-item"><div class="vocab-en">progress</div><div class="vocab-eq">= advancement, development</div><div class="vocab-ko">진보, 발전</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="section-p39" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-blue">39</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-blue">문장 삽입</div>
+        <div class="passage-title">겨울 온실의 극적 변화 — 첫인상은 속일 수 있다</div>
+        <div class="passage-subtitle">A Dramatic Transformation in Winter Greenhouse Harvest</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>겨울 온실은 새벽에는 <b>죽은 듯 보이지만</b>, 몇 시간 후 태양이 데우면 <b>생명력 넘치는 모습</b>으로 변한다.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item"><div class="info-item-label">삽입 문장</div><p>"Yet a few hours later, after the sun has warmed the greenhouses above freezing, the second visit presents a <b>miraculous contrast</b>." → S3 다음 삽입</p></div>
+        <div class="info-item"><div class="info-item-label">핵심 메시지</div><p>External harshness ≠ Internal productivity / 첫인상이 농업 방법의 실제 가치를 드러내지 못함</p></div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">삽입 위치</div><div class="exam-point-text">새벽에 얼어있고 황량한 광경(S2, S3) → <b>삽입: "Yet... miraculous contrast"</b> → 건강한 잎 모습(S5,S6)</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">추론</div><div class="exam-point-text">초기 관찰이 농업 방법의 실행 가능성에 대한 잘못된 결론으로 이어질 수 있음</div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">striking</div><div class="vocab-eq">= remarkable, impressive</div><div class="vocab-ko">인상적인</div></div>
+        <div class="vocab-item"><div class="vocab-en">bleak</div><div class="vocab-eq">= desolate, grim</div><div class="vocab-ko">황량한</div></div>
+        <div class="vocab-item"><div class="vocab-en">vigorous</div><div class="vocab-eq">= robust, energetic</div><div class="vocab-ko">활기찬</div></div>
+        <div class="vocab-item"><div class="vocab-en">stretch</div><div class="vocab-eq">= extend</div><div class="vocab-ko">뻗다</div></div>
+        <div class="vocab-item"><div class="vocab-en">convince</div><div class="vocab-eq">= persuade</div><div class="vocab-ko">확신시키다</div></div>
+        <div class="vocab-item"><div class="vocab-en">shade</div><div class="vocab-eq">= tone, hue</div><div class="vocab-ko">색조</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="section-p40" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-purple">40</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-purple">요약</div>
+        <div class="passage-title">어린이 독립성 — 부모 노력이 아닌 사회 구조 변화 필요</div>
+        <div class="passage-subtitle">Environmental Constraints on Children's Independence</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>아이들의 독립성을 키우기 위해서는 <b>부모가 아닌 사회 구조와 환경의 변화</b>가 필요하다.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-item"><div class="info-item-label">문제 상황</div><p>안전한 통학로 부족 / 쇼핑몰이 십대 쫓아냄 / 활동으로 채워진 일정 → 아이 혼자 불가</p></div>
+        <div class="info-item"><div class="info-item-label">필요한 변화</div><p>물리적 구조 + 문화적 변화 → <b>가벼운 감독 아래 자유로운 이동</b> 가능한 환경</p></div>
+        <div class="info-item"><div class="info-item-label">요약 빈칸</div><p>(A) structural and cultural constraints / (B) supportive environments with light supervision</p></div>
+      </div>
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">요약 핵심</div><div class="exam-point-text">underparenting requires <b>structural change</b> = 사회 인프라와 문화가 함께 바뀌어야</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">추론</div><div class="exam-point-text">아이 의존성 ↑의 원인 = 부모 태도가 아닌 <b>도시/교외의 구조적·문화적 제약</b></div></div>
+      </div>
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">resilience</div><div class="vocab-eq">= toughness, adaptability</div><div class="vocab-ko">회복력</div></div>
+        <div class="vocab-item"><div class="vocab-en">underparenting</div><div class="vocab-eq">= lack of supervision</div><div class="vocab-ko">부모의 과소 보살핌</div></div>
+        <div class="vocab-item"><div class="vocab-en">tolerance</div><div class="vocab-eq">= acceptance, forbearance</div><div class="vocab-ko">관용</div></div>
+        <div class="vocab-item"><div class="vocab-en">independence</div><div class="vocab-eq">= autonomy</div><div class="vocab-ko">독립</div></div>
+        <div class="vocab-item"><div class="vocab-en">supervised</div><div class="vocab-eq">= monitored, overseen</div><div class="vocab-ko">감독받는</div></div>
+        <div class="vocab-item"><div class="vocab-en">clinical</div><div class="vocab-eq">= medical, therapeutic</div><div class="vocab-ko">임상적인</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="section-p4142" class="section">
+  <div class="passage-card open">
+    <div class="passage-header" onclick="toggleCard(this)">
+      <div class="passage-num num-green">41-42</div>
+      <div class="passage-header-info">
+        <div class="passage-type-badge badge-green">대의 파악 (장문)</div>
+        <div class="passage-title">인내심의 변화: 수동적 약자의 태도 → 능동적 힘</div>
+        <div class="passage-subtitle">Patience: From Passivity to Power in a Fast World</div>
+      </div>
+      <div class="toggle-icon">▾</div>
+    </div>
+    <div class="passage-body">
+      <div class="core-box">
+        <div class="core-box-label">⚡ 핵심 한 줄</div>
+        <p>인내는 과거에는 <b>수동적 약자의 태도</b>였지만, 속도 사회에서는 오히려 <b>힘이 되는 능동적 선택</b>으로 변화했다.</p>
+      </div>
+
+      <div class="flow-section">
+        <div class="flow-title">🔄 관점의 전환</div>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot red"></div><div class="flow-line"></div></div>
+            <div class="flow-text">예전: patience = <b>powerless waiting</b> (가정주부, 인종적 소수자, 자기를 내세우지 않는 직원에게 강요)</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot orange"></div><div class="flow-line"></div></div>
+            <div class="flow-text">BUT 사회 가속화 → "something shifts"</div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-connector"><div class="flow-dot green"></div></div>
+            <div class="flow-text">지금: patience = <b>powerful resistance</b> / 서두르지 않는 능력 = 세상에 대한 유리한 입장</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sentence-section">
+        <div class="flow-title">📝 핵심 문장 분석</div>
+        <div class="sentence-item">
+          <div class="sentence-num">S8 · 핵심 반전</div>
+          <div class="sentence-orig">In more and more contexts, patience becomes a <span class="keyword">form of power</span>. In a world geared for hurry, the capacity to <span class="keyword">resist the urge to hurry</span> is a way to gain purchase on the world.</div>
+          <div class="sentence-ko">점점 더 많은 맥락에서 인내심은 권력의 한 형태가 된다. 서두름에 맞춰진 세상에서, 서두르고 싶은 충동을 억제하는 능력은 세상에 대한 유리한 입장을 얻는 방식이다.</div>
+          <div class="sentence-note">geared for = oriented toward, designed for 서두름에 맞춰진</div>
+        </div>
+        <div class="sentence-item">
+          <div class="sentence-num">S6 · 구시대 개념</div>
+          <div class="sentence-orig">In all such cases, patience is a way of <span class="keyword">psychologically accommodating yourself to a lack of power</span>, intended to help you to resign yourself to your lowly position.</div>
+          <div class="sentence-ko">그런 경우에 인내심은 권력의 부족에 여러분을 심리적으로 순응시키는 방식이고, 낮은 지위로 단념하도록 돕기 위해 의도된 태도이다.</div>
+          <div class="sentence-note">이 문장이 "예전" 관점 → S7 "But as society accelerates"로 반전</div>
+        </div>
+      </div>
+
+      <div class="exam-points">
+        <div class="exam-points-title">🎯 시험 포인트</div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-yellow">주제</div><div class="exam-point-text">The transformation of deliberate restraint from inaction to influence in a hurried world</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-blue">제목</div><div class="exam-point-text">Mastering the Art of Deliberate Restraint / Patience: From Passivity to Power</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-red">핵심 어휘</div><div class="exam-point-text">self-effacing = modest, unassertive / geared for = oriented toward / derive = obtain / accommodating = adaptable</div></div>
+        <div class="exam-point-item"><div class="exam-point-tag tag-green">추론</div><div class="exam-point-text">빠른 사회에서 서두르지 않기로 선택하는 것은 오히려 힘이 될 수 있다 (empowering)</div></div>
+      </div>
+
+      <div class="vocab-grid">
+        <div class="vocab-item"><div class="vocab-en">self-effacing</div><div class="vocab-eq">= modest, unassertive</div><div class="vocab-ko">자기를 내세우지 않는</div></div>
+        <div class="vocab-item"><div class="vocab-en">disturbingly</div><div class="vocab-eq">= alarmingly</div><div class="vocab-ko">불안하게 할 정도로</div></div>
+        <div class="vocab-item"><div class="vocab-en">accommodate</div><div class="vocab-eq">= adapt, adjust</div><div class="vocab-ko">맞추어 주다</div></div>
+        <div class="vocab-item"><div class="vocab-en">geared for</div><div class="vocab-eq">= oriented toward</div><div class="vocab-ko">~에 맞춰진</div></div>
+        <div class="vocab-item"><div class="vocab-en">derive</div><div class="vocab-eq">= obtain, extract</div><div class="vocab-ko">얻다, 끌어내다</div></div>
+        <div class="vocab-item"><div class="vocab-en">fulfillment</div><div class="vocab-eq">= accomplishment</div><div class="vocab-ko">성취감</div></div>
+        <div class="vocab-item"><div class="vocab-en">trumpeting</div><div class="vocab-eq">= proclaiming boastfully</div><div class="vocab-ko">과시하며 알리다</div></div>
+        <div class="vocab-item"><div class="vocab-en">resign</div><div class="vocab-eq">= accept passively</div><div class="vocab-ko">단념하다</div></div>
+      </div>
+
+      <div class="qa-section">
+        <div class="qa-title">❓ 핵심 문제</div>
+        <div class="qa-item">
+          <div class="qa-question" onclick="toggleQA(this)">
+            <div class="qa-q-num">Q1</div>
+            <div class="qa-q-text">다음 글의 주제로 가장 적절한 것은?</div>
+            <div class="qa-arrow">▾</div>
+          </div>
+          <div class="qa-answer">
+            <div class="answer-label">✓ 정답: ③</div>
+            <div class="answer-choice wrong"><div class="choice-mark">①</div><div class="choice-text">Societal expectations placed on domestic roles and marginalized groups</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">②</div><div class="choice-text">Misinterpretations of nonverbal behavior across cultures</div></div>
+            <div class="answer-choice correct"><div class="choice-mark">③ ✓</div><div class="choice-text">The transformation of deliberate restraint from inaction to influence in a hurried world</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">④</div><div class="choice-text">How chronic haste leads people to postpone all satisfaction</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">⑤</div><div class="choice-text">The broad evolution of human behavioral traits over time</div></div>
+            <div class="answer-explanation"><b>해설:</b> 글 전체가 인내심이 수동적 약자의 태도에서 능동적 힘의 형태로 변화했다는 것 → "transformation of deliberate restraint from inaction to influence"</div>
+          </div>
+        </div>
+        <div class="qa-item">
+          <div class="qa-question" onclick="toggleQA(this)">
+            <div class="qa-q-num">Q추론</div>
+            <div class="qa-q-text">Which of the following can be inferred from the passage?</div>
+            <div class="qa-arrow">▾</div>
+          </div>
+          <div class="qa-answer">
+            <div class="answer-label">✓ 정답: ③</div>
+            <div class="answer-choice wrong"><div class="choice-mark">①</div><div class="choice-text">Patience is no longer useful in modern society</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">②</div><div class="choice-text">People in the past viewed patience as a form of resistance</div></div>
+            <div class="answer-choice correct"><div class="choice-mark">③ ✓</div><div class="choice-text">In fast-paced societies, choosing not to rush can be empowering</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">④</div><div class="choice-text">Patience always leads to delayed satisfaction</div></div>
+            <div class="answer-choice wrong"><div class="choice-mark">⑤</div><div class="choice-text">Employees who wait quietly are usually promoted quickly</div></div>
+            <div class="answer-explanation"><b>해설:</b> S8: "the capacity to resist the urge to hurry... is a way to gain purchase on the world" → 서두르지 않는 것이 힘이 됨 (empowering)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end main -->
+
+<button class="scroll-top" id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  function showSection(id) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+    document.getElementById('section-' + id).classList.add('active');
+    event.target.classList.add('active');
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+
+  function toggleCard(header) {
+    header.parentElement.classList.toggle('open');
+  }
+
+  function toggleQA(header) {
+    header.parentElement.classList.toggle('open');
+  }
+
+  window.addEventListener('scroll', () => {
+    const btn = document.getElementById('scrollTopBtn');
+    if (window.scrollY > 300) btn.classList.add('visible');
+    else btn.classList.remove('visible');
+  });
+
+  // Open all passage cards by default when switching sections
+  document.querySelectorAll('.nav-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      setTimeout(() => {
+        document.querySelectorAll('.section.active .passage-card').forEach(card => {
+          card.classList.add('open');
+        });
+      }, 50);
+    });
+  });
+</script>
+</body>
+</html>
